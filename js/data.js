@@ -10,7 +10,7 @@ const SITE = {
   headline: "Hi, I'm Suu Wutt Yee Hnin.",
   tagline: "Analysis · Research · ETL · Statistical Modelling · AI/ML",   // short line of strengths under the role
   available: "Open to opportunities and collaboration",        // green pill at the top of the home page ("" hides it)
-  intro: "I'm a Data Analyst at Ace of Data and an HND Computing student at KMD College. I'm passionate about turning messy data into useful insights: extracting and cleaning it, using statistics and machine learning to find patterns and make predictions, and explaining the results in simple words. My research covers agriculture, finance and healthcare.",
+  intro: "I'm a Data Analyst at Ace of Data and an HND Computing student (Pearson Edexcel, UK). I'm passionate about turning messy data into useful insights: extracting and cleaning it, using statistics and machine learning to find patterns and make predictions, and explaining the results in simple words. My research covers agriculture, finance and healthcare.",
   photo: "images/Suu_ProPic.PNG", 
   email: "suuwuttyeehnin@gmail.com",
   resume: "",                     // e.g. "documents/resume.pdf" (leave "" to hide the button)
@@ -20,13 +20,13 @@ const SITE = {
   ],
 
   skills: ["Data Analysis", "ETL", "Statistical Modeling", "Machine Learning", "Time-Series Forecasting",
-           "AI/ML Research", "Systems Analysis", "Networking", "Databases"],
+           "AI/ML Research", "Systems Analysis",  "Databases"],
 
   /* ---------- ABOUT PAGE ---------- */
   summary: {
-    who: "I'm Suu Wutt Yee Hnin, a computing student from Yangon, Myanmar with a strong interest in Data Science, and Artificial Intelligence. I'm studying for a Bachelor of Information Technology at Technology University (Thanlyin) and a Higher National Diploma in Computing at KMD College.",
+    who: "I'm Suu Wutt Yee Hnin, a computing student from Yangon, Myanmar with a strong interest in Data Science, and Artificial Intelligence. I'm studying for a Bachelor of Information Technology at Technology University (Thanlyin) and a Higher National Diploma in Computing awarded by Pearson Edexcel, UK.",
     doing: "Right now I'm a Data Analyst at Ace of Data, where I explore research datasets, review academic papers and help with agricultural research across Myanmar and other Asian countries. I'm also building a gold price forecasting model.",
-    can: "I am passionate about turning messy data into clear answers: I clean and model it, find patterns with statistics and machine learning, and show the results in charts and reports. I can also explain tricky ideas in simple words, which I practised as a lecturer for HND students."
+    can: "I am passionate about turning messy data into clear answers: I clean and model it, find patterns with statistics and machine learning, and show the results in charts and reports. I can also explain tricky ideas in simple words, which I practised as an assistant lecturer for HND students."
   },
 
   interests: [
@@ -41,9 +41,9 @@ const SITE = {
   ],
 
   techSkills: [
-    { icon: "📊", group: "Data analysis", skills: ["Exploratory data analysis", "Data cleaning", "Descriptive statistics", "Outlier detection", "Spearman correlation", "Data visualization"] },
-    { icon: "🔮", group: "Modelling & AI", skills: ["Time-series forecasting", "Machine learning", "Feature engineering", "Model evaluation", "Data modeling", "Statistical modeling"] },
-    { icon: "🛠️", group: "Programming & systems", skills: ["Python", "SQL", "C#", "Web development", "Databases", "ETL", "Systems analysis", "Networking"] },
+    { icon: "📊", group: "Data analysis", skills: ["Data Cleaning", "Data Wrangling", "EDA", "Data Visualization", "Statistics", "Correlation Analysis", "Data Integration", "Data Interpretation"] },
+    { icon: "🔮", group: "Modelling & AI", skills: ["Mathematical modeling", "Statistical modeling", "Time-series Analysis", "Regression", "Classification", "Clustering", "Forecasting", "Optimization", "Feature engineering", "Model evaluation", "Data modeling"] },
+    { icon: "🛠️", group: "Programming & systems", skills: ["Python", "SQL", "C#", "JavaScript", "HTML", "CSS", "Git", "APIs", "Web Development", "Database Design", "ETL", "Systems analysis"] },
     { icon: "🔬", group: "Research", skills: ["Literature review", "Research paper analysis", "Research presentations", "Report writing"] }
   ],
 
@@ -76,7 +76,7 @@ const SITE = {
       role: "Assistant Lecturer (HND)",
       org: "KMD College",
       location: "Yangon, Myanmar",
-      dates: "June 2025 - April 2026",
+      dates: "February 2026 - April 2026",
       points: [
         { label: "Student Guidance", text: "Acted as a guide for HND students, answering their questions and helping them stay on track with their studies." },
         { label: "Learning Support", text: "Helped students understand their lessons by explaining difficult topics in simpler, everyday terms." },
@@ -95,7 +95,7 @@ const SITE = {
       note: "A five-year bachelor's degree programme in information technology."
     },
     {
-      degree: "Higher National Diploma (HND) in Computing",
+      degree: "Higher National Diploma (HND) in Computing awarded by Pearson Edexcel, UK",
       school: "KMD College",
       dates: "2025 - 2027",
       status: "In progress",
@@ -114,6 +114,39 @@ const SITE = {
      meta  = type and date shown under the title
      papers = the papers you read, shown when the card is opened ---------- */
   research: [
+
+        {
+      icon: "💧",
+      title: "Quantum Differential Evolution for Water Quality Prediction",
+      meta: "Paper review (May 2026)",
+      desc: "Reviewed a smart-city framework (QDEDL-WQI) that tackles the slow, costly lab testing of water quality. It estimates the Water Quality Index with an adaptive neuro-fuzzy system (ANFIS) and sorts water into five quality levels, from Very Bad to Excellent, with an attention-based bidirectional GRU whose settings are tuned by quantum differential evolution. On 175 balanced samples it reached 90.86% accuracy and beat six baseline classifiers (MLP, GNB, LR, SGD, DT and GB) while running fastest at 3.18 seconds.",
+      tags: ["Deep Learning", "ANFIS", "Quantum", "Metaheuristic Optimization", "Classification", "Water Quality"],
+      details: [
+        "Pipeline: Z-score normalization, angle-based outlier detection (ABOD), ANFIS for Water Quality Index prediction, then the attention-based BiGRU for five-class classification.",
+        "Optimization: quantum differential evolution encodes candidate settings as qubits and uses mutation, crossover and greedy selection to minimize the classification error rate.",
+        "Data: a Kaggle water quality dataset of 175 samples (35 per class), with the index built from seven water parameters.",
+        "Results: the 80:20 split gave 90.86% accuracsy, 77.97% precision, 77.14% recall and 77.24% F1. The 70:30 split gave 89.09% accuracy. Baselines scored 78.28% to 86.00% accuracy.",
+        "Limitations: a small dataset; results report classification only, not how accurate the ANFIS index predictions are; the training settings in the text (learning rate 0.01, 50 epochs, batch size 5) differ from Table 1 (0.001, 100 epochs, batch size 32); no real-time deployment was tested."
+      ],
+      papers: [
+        "Abdel-Khalek et al. (2026). Quantum differential evolution-optimized deep learning for water quality prediction in smart cities. Alexandria Engineering Journal 143."
+      ]
+    },
+
+    {
+      icon: "🧠",
+      title: "AI, Optimization & Risk Modelling Methods",
+      meta: "Research presentation (July 2026)",
+      desc: "Looked at how machine learning and mathematical modelling are applied to real decisions: AI for underwriting, claims and fraud detection in US trucking insurance (mixed methods, 300 participants), and a water quality framework that predicts the index with ANFIS and classifies it with an attention-based bidirectional GRU tuned by quantum differential evolution, which beat six baseline classifiers.",
+      tags: ["Machine Learning", "Deep Learning", "Optimization", "Risk Management", "Fuzzy Logic"],
+      papers: [
+        "Nuur et al. (2026). Transforming the future of finance and business management with AI: mathematical modeling, automation, risk management, and data-driven decision making. Scientific African 33.",
+        "Abdel-Khalek et al. (2026). Quantum differential evolution-optimized deep learning for water quality prediction in smart cities. Alexandria Engineering Journal 143."
+      ]
+    },
+
+
+
     {
       icon: "📈",
       title: "Gold Price Drivers & Market Behaviour",
@@ -140,10 +173,11 @@ const SITE = {
         "Zhang et al. (2025). Harmonizing global hazardous-waste classifications for lithium-ion battery black mass. Environmental Science & Technology 59."
       ]
     },
+
     {
       icon: "♻️",
       title: "Circular Economy & Policy for EV Batteries",
-      meta: "Research presentation (September 2026)",
+      meta: "Research presentation (October 2026)",
       desc: "Studied how policy and system design shape battery circularity: a material flow model of lithium and nickel for Finland's EV fleet, the tension between life extension and recycled-content targets, China's informal recycling problem and how coordinated extended producer responsibility could move most batteries into formal channels, a game-theory comparison of recycling models under carbon trading, and second-life batteries powering a remote off-grid community.",
       tags: ["Circular Economy", "Material Flow Analysis", "EPR Policy", "Game Theory", "Second-life Batteries"],
       papers: [
@@ -167,17 +201,7 @@ const SITE = {
         "World Health Organization (2017). Depression and other common mental disorders: global health estimates."
       ]
     },
-    {
-      icon: "🧠",
-      title: "AI, Optimization & Risk Modelling Methods",
-      meta: "Research presentation (July 2026)",
-      desc: "Looked at how machine learning and mathematical modelling are applied to real decisions: AI for underwriting, claims and fraud detection in US trucking insurance (mixed methods, 300 participants), and a water quality framework that predicts the index with ANFIS and classifies it with an attention-based bidirectional GRU tuned by quantum differential evolution, which beat six baseline classifiers.",
-      tags: ["Machine Learning", "Deep Learning", "Optimization", "Risk Management", "Fuzzy Logic"],
-      papers: [
-        "Nuur et al. (2026). Transforming the future of finance and business management with AI: mathematical modeling, automation, risk management, and data-driven decision making. Scientific African 33.",
-        "Abdel-Khalek et al. (2026). Quantum differential evolution-optimized deep learning for water quality prediction in smart cities. Alexandria Engineering Journal 143."
-      ]
-    }
+    
   ],
 
   /* ---------- PROJECTS: every project has the same shape.
